@@ -19,9 +19,9 @@
 ## 🙋‍♂️ Let's Connect:
 
 <div align="left" style="display:flex; gap: 15px;">
-  <a href="https://x.com/dev__drew" style="text-decoration: none;">
+  <!-- <a href="https://x.com/dev__drew" style="text-decoration: none;">
     <img width="40" height="40" src="https://img.icons8.com/3d-fluency/40/x.png" alt="x"/>
-  </a>
+  </a> -->
   <a href="https://www.linkedin.com/in/andrew-ochieng-00b076180" style="text-decoration: none;">
     <img width="40" height="40" src="https://img.icons8.com/3d-fluency/40/linkedin.png" alt="linkedin"/>
   </a>
