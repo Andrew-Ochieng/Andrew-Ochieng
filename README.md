@@ -38,4 +38,4 @@
 
 ## 💻 Tech Stack
 
-<img  src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,js,ts,react,nextjs,vue,nuxtjs,jquery,postgres,mysql,sqlite,mongodb,css,sass,tailwind,bootstrap,git,github,figma,ai,xd,ps" style="width: 500px" />
+<img  src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,js,ts,flutter,react,nextjs,vue,nuxtjs,jquery,postgres,mysql,sqlite,mongodb,css,sass,tailwind,bootstrap,git,github,figma,ai,xd,ps" style="width: 500px" />
