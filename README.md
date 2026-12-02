@@ -78,8 +78,8 @@ I value **good architecture, thoughtful design, engineering discipline and softw
 ## GitHub Overview
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Andrew-Ochieng&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Andrew's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andrew-Ochieng&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Andrew-Ochieng&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub Statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Andrew-Ochieng&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p align="center">
