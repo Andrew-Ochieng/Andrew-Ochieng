@@ -78,13 +78,13 @@ I value **good architecture, thoughtful design, engineering discipline and softw
 ## GitHub Overview
 
 <p align="center">
-  <img
-    src="./github-metrics.svg"
-    alt="Andrew Ochieng's GitHub Engineering Metrics"
-    width="100%"
-  />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Andrew-Ochieng&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub Statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Andrew-Ochieng&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Andrew-Ochieng&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 ## Let's Connect
 
